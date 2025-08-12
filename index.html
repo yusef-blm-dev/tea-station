@@ -14,8 +14,320 @@
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <h1>tea station</h1>
-    <!-- YOUR CODE GOES HERE -->
-    <script src="app.js"></script>
+    <!-- navbar -->
+    <!-- navbar icon -->
+    <span class="navbar-icon" id="nav-btn"> <i class="fas fa-bars"></i> </span>
+    <nav class="navbar" id="navbar">
+      <div class="navbar-header">
+        <span class="nav-close" id="nav-close">
+          <f class="fas fa-times"></f>
+        </span>
+      </div>
+      <ul class="list-items">
+        <li><a href="index.html" class="nav-link">home</a></li>
+        <li><a href="skills.html" class="nav-link">skills</a></li>
+        <li><a href="about.html" class="nav-link">about</a></li>
+        <li><a href="products.html" class="nav-link">products</a></li>
+      </ul>
+    </nav>
+    <!-- header -->
+    <header class="header">
+      <div class="banner">
+        <h2>over one hundred flavors of</h2>
+        <h1>specially <br />crafted tea</h1>
+        <a href="skills.html" class="btn banner-btn">explore</a>
+      </div>
+    </header>
+    <!-- end of header -->
+    <!-- content divider -->
+    <div class="content-divider"></div>
+    <!-- end of content divider -->
+    <!-- skills section -->
+    <section class="skills clearfix">
+      <!-- single skill -->
+      <article class="skill">
+        <span class="skill-icon">
+          <i class="fas fa-mug-hot"></i>
+        </span>
+        <h4 class="skill-title">made in US</h4>
+        <p class="skill-text">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis,
+          quidem!
+        </p>
+      </article>
+      <!-- end of single skill -->
+      <!-- single skill -->
+      <article class="skill">
+        <span class="skill-icon">
+          <i class="fas fa-glass-cheers"></i>
+        </span>
+        <h4 class="skill-title">relaxation</h4>
+        <p class="skill-text">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis,
+          quidem!
+        </p>
+      </article>
+      <!-- end of single skill -->
+      <!-- single skill -->
+      <article class="skill">
+        <span class="skill-icon">
+          <i class="fas fa-bomb"></i>
+        </span>
+        <h4 class="skill-title">energy</h4>
+        <p class="skill-text">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis,
+          quidem!
+        </p>
+      </article>
+      <!-- end of single skill -->
+      <!-- single skill -->
+      <article class="skill">
+        <span class="skill-icon">
+          <i class="fas fa-mortar-pestle"></i>
+        </span>
+        <h4 class="skill-title">family recipe</h4>
+        <p class="skill-text">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Officiis,
+          quidem!
+        </p>
+      </article>
+      <!-- end of single skill -->
+    </section>
+    <!-- end of skills section -->
+    <!-- about section -->
+    <section>
+      <div class="section-center clearfix">
+        <div class="about-img">
+          <div class="about-picture-container">
+            <img
+              src="./images/about-bcg.jpeg"
+              alt="tea station picture"
+              class="about-picture"
+            />
+          </div>
+        </div>
+        <div class="about-info">
+          <div class="section-title">
+            <h3>about our</h3>
+            <h2>tea station</h2>
+          </div>
+          <p class="about-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus
+            numquam ex incidunt aliquid molestias est.
+          </p>
+          <p class="about-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus
+            numquam ex incidunt aliquid molestias est.
+          </p>
+          <a href="" class="btn about-btn">learn more</a>
+        </div>
+      </div>
+    </section>
+    <!-- end of about section -->
+    <!-- products section -->
+    <section class="products">
+      <div class="section-center clearfix">
+        <div class="products-info">
+          <div class="section-title">
+            <h3>check out</h3>
+            <h2>our products</h2>
+          </div>
+          <p class="products-text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla
+            excepturi expedita dolore voluptatem provident, fugiat numquam
+            temporibus sit obcaecati qui esse itaque magni aspernatur
+            doloremque?
+          </p>
+          <a href="products.html" class="btn products-btn">inventory</a>
+        </div>
+        <div class="products-inventory clearfix">
+          <div class="single-product">
+            <img
+              src="./images/product-1.jpeg"
+              alt="product 1"
+              class="product-img"
+            />
+            <h4 class="product-title">ginger peach tea</h4>
+            <h4 class="product-price">$6.99</h4>
+          </div>
+          <div class="single-product">
+            <img
+              src="./images/product-2.jpeg"
+              alt="product 1"
+              class="product-img"
+            />
+            <h4 class="product-title">white tea</h4>
+            <h4 class="product-price">$8.25</h4>
+          </div>
+          <div class="single-product">
+            <img
+              src="./images/product-3.jpeg"
+              alt="product 1"
+              class="product-img"
+            />
+            <h4 class="product-title">fruit sangria</h4>
+            <h4 class="product-price">$7.80</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end of products section -->
+    <!-- services section -->
+    <section class="services">
+      <div class="section-title services-title">
+        <h3>explore</h3>
+        <h2>our services</h2>
+      </div>
+      <div class="section-center clearfix">
+        <article class="service-card">
+          <div class="service-img-container">
+            <img
+              src="./images/service_1.jpg"
+              alt="service 1"
+              class="service-img"
+            />
+            <span class="service-icon">
+              <i class="fas fa-mortar-pestle fa-fw"></i>
+            </span>
+          </div>
+          <div class="service-info">
+            <h4>custom recipies</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eveniet
+              officia porro harum tempore expedita labore.
+            </p>
+            <a href="products.html" class="btn service-btn">read more</a>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-img-container">
+            <img
+              src="./images/service_2.jpg"
+              alt="service 1"
+              class="service-img"
+            />
+            <span class="service-icon">
+              <i class="fas fa-home fa-fw"></i>
+            </span>
+          </div>
+          <div class="service-info">
+            <h4>home delivary</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eveniet
+              officia porro harum tempore expedita labore.
+            </p>
+            <a href="products.html" class="btn service-btn">read more</a>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-img-container">
+            <img
+              src="./images/service_3.jpg"
+              alt="service 1"
+              class="service-img"
+            />
+            <span class="service-icon">
+              <i class="fas fa-mug-hot fa-fw"></i>
+            </span>
+          </div>
+          <div class="service-info">
+            <h4>tea aging</h4>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eveniet
+              officia porro harum tempore expedita labore.
+            </p>
+            <a href="products.html" class="btn service-btn">read more</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- end of services section -->
+    <!-- contact section -->
+    <section class="contact">
+      <div class="section-center clearfix">
+        <article class="contact-info">
+          <div class="contact-item">
+            <h4 class="contact-title">
+              <span class="contact-icon">
+                <i class="fas fa-location-arrow"></i>
+                address
+              </span>
+            </h4>
+            <h4 class="contact-text">
+              old sidi boulaalam <br />
+              boulemane, missour
+            </h4>
+          </div>
+          <div class="contact-item">
+            <h4 class="contact-title">
+              <span class="contact-icon">
+                <i class="fas fa-envelope"></i>
+                email
+              </span>
+            </h4>
+            <h4 class="contact-text">email@gmail.com</h4>
+          </div>
+          <div class="contact-item">
+            <h4 class="contact-title">
+              <span class="contact-icon">
+                <i class="fas fa-phone"></i>
+                phone number
+              </span>
+            </h4>
+            <h4 class="contact-text">+212678514892</h4>
+          </div>
+        </article>
+        <article class="contact-form">
+          <h3 class="form-title">contact us</h3>
+          <form action="https://formspree.io/f/mjkolbdv" method="POST">
+            <div class="form-group">
+              <input
+                type="text"
+                name="name"
+                placeholder="name"
+                class="form-control"
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="email"
+                class="form-control"
+              />
+              <textarea
+                name="message"
+                rows="5"
+                class="form-control"
+                placeholder="message"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn submit-btn">submit here</button>
+          </form>
+        </article>
+      </div>
+    </section>
+    <!-- end of contact section -->
+    <!-- footer -->
+    <footer class="footer">
+      <div class="section-center">
+        <div class="social-icons">
+          <a href="#" class="social-icon">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="#" class="social-icon">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+        <h4 class="footer-text">
+          &copy;<span id="date"></span>
+          <span class="company">tea station</span>
+          all rights reserved
+        </h4>
+      </div>
+    </footer>
+    <!-- end of footer -->
+    <script src="./app.js"></script>
   </body>
 </html>
